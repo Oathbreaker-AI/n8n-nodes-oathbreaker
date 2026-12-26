@@ -52,7 +52,7 @@ The last four are under **Options**. An option you do not add is not sent, and t
 
 **Stop sequences.** The API has none. When another node passes stop sequences, this node cuts the answer at the first one after it arrives. The model still writes its whole answer, and the account pays for all of it.
 
-**Text only.** The models read and write text. Images and files are not sent to the API.
+**Text only.** This node sends and receives text. Images and files are not sent to the API. Every model except `oathbreaker-glm-5.3` reads images when you call the API directly.
 
 **Reasoning** is kept out of the answer. n8n's AI Agent rebuilds the conversation after each tool run without the model's reasoning, so the follow-up request goes out without it. The API accepts the request either way.
 

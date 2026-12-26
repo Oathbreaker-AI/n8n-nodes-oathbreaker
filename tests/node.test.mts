@@ -514,7 +514,7 @@ test('an image is refused before anything is sent', async () => {
 			async () => await model.invoke([message]),
 			(error: any) => {
 				assert.equal(error.constructor.name, 'NodeOperationError');
-				assert.equal(error.message, 'Oathbreaker models read text only');
+				assert.equal(error.message, 'This node sends text only');
 				assert.match(error.description, /Take it out of the message/);
 				return true;
 			},

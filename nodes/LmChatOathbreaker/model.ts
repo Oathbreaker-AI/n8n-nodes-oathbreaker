@@ -167,8 +167,8 @@ function textOf(message: Message, refuse: Refuse): string {
 		if (part.type === 'text') parts.push(part.text);
 		else if (part.type === 'file') {
 			throw refuse(
-				'Oathbreaker models read text only',
-				'A message carries an image, audio or a file, and the Oathbreaker models read text only. Take it out of the message.',
+				'This node sends text only',
+				'A message carries an image, audio or a file, and this node sends text only. Take it out of the message.',
 			);
 		}
 	}

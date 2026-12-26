@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-oathbreaker",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n chat model node for Oathbreaker AI: abliterated GLM, DeepSeek and Kimi models for the AI Agent and other AI nodes.",
 	"license": "MIT",
 	"homepage": "https://oathbreaker.ai",
