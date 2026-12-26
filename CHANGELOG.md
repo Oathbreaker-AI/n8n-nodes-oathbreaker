@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 (2026-12-26)
+
+- The error for a message with an image, audio or a file says that this node sends text only. It used to say the models read text only; most of them read images when you call the API directly.
+
 ## 0.1.0 (2026-12-03)
 
 First release.

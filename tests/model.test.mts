@@ -184,7 +184,7 @@ test('files and built-in tools are refused here, with a reason', () => {
 			toApiMessages([
 				{ role: 'user', content: [{ type: 'file', mediaType: 'image/png', data: 'AAAA' }] },
 			]),
-		/read text only/,
+		/sends text only/,
 	);
 	assert.throws(
 		() => toApiTools([{ type: 'provider', name: 'web_search' }]),
