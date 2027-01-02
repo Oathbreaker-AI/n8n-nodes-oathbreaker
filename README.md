@@ -112,6 +112,7 @@ n8n asks for community nodes to be published from GitHub Actions with an npm pro
 
 - [Oathbreaker API reference](https://oathbreaker.ai/docs)
 - [Models and prices](https://oathbreaker.ai/pricing)
+- [Uncensored LLM API](https://oathbreaker.ai/uncensored-llm-api): every model, and what whole jobs cost
 - [n8n community nodes documentation](https://docs.n8n.io/integrations/#community-nodes)
 
 ## Version history
